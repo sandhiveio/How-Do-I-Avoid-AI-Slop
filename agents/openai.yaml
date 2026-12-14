@@ -1,0 +1,4 @@
+interface:
+  display_name: "How Do I Avoid AI Slop?"
+  short_description: "Design and verify distinctive interfaces"
+  default_prompt: "Используй $how-do-i-avoid-ai-slop, чтобы сделать интерфейс без ИИ слопа и проверить основной сценарий."
