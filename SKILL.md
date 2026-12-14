@@ -1,6 +1,6 @@
 ---
 name: how-do-i-avoid-ai-slop
-description: Design, build, or refine a distinctive interface when asked for UI without AI slop, generic AI styling, or «интерфейс без ИИ слопа». Research relevant product and visual references, adapt them to the project, and verify the rendered result.
+description: Design, build, or refine a distinctive interface when asked for UI without AI slop or generic AI styling. Research relevant product and visual references, adapt them to the project, and verify the rendered result.
 ---
 
 # How Do I Avoid AI Slop?
